@@ -340,6 +340,7 @@ A web-based IPL auction project focused on player management and auction-related
 **"Turning ideas into meaningful digital experiences."**
 <div align="center">
 <p>
+  **"Turning ideas into meaningful digital experiences."**
   <a href="https://nowfiii-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
