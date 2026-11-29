@@ -15,8 +15,8 @@
 ████╗  ██║██╔═══██╗██║    ██║██╔════╝██╔══██╗██║     
 ██╔██╗ ██║██║   ██║██║ █╗ ██║█████╗  ███████║██║     
 ██║╚██╗██║██║   ██║██║███╗██║██╔══╝  ██╔══██║██║     
-██║ ╚████║╚██████╔╝╚███╔███╔╝███████╗██║  ██║███████╗
-╚═╝  ╚═══╝ ╚═════╝  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝╚══════╝
+██║ ╚████║╚██████╔╝╚███╔███╔╝██      ██║  ██║███████╗
+╚═╝  ╚═══╝ ╚═════╝  ╚══╝╚══╝ ╚═╝     ╚═╝  ╚═╝╚══════╝
 
 ███╗   ███╗
 ████╗ ████║
@@ -85,6 +85,8 @@
 <p>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Spline-000000?style=for-the-badge&logo=spline&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
 </p>
 
 ### Backend & Database
