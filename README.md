@@ -218,12 +218,7 @@ A digital platform designed to improve the accessibility, organization, and mana
 - Responsive frontend experience.
 - Improved accessibility to innovation lab resources.
 
-**Technology Focus**
 
-- Front-End Development
-- Responsive Web Design
-- User Interface Development
-- Lab Access Management
 
 ---
 
@@ -291,14 +286,6 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 ## 💼 Experience
-
-### Vyphera Groups Pvt Ltd
-**Front-End Developer | UI/UX Designer**  
-*September 2025 – Present*
-
-- Working with the Front-End Development Team.
-- Contributing to UI/UX design and digital poster creation.
-- Developing user-focused interfaces and visual assets.
 
 ### NSIC
 **Computer Vision Intern**  
