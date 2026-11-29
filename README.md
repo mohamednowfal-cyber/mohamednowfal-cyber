@@ -1,5 +1,3 @@
-<!-- ===================== PROFILE HEADER ===================== -->
-
 <div align="center">
 
 <pre>
@@ -53,8 +51,7 @@
 - 🚀 Exploring full-stack development, AI-powered applications, and innovative technologies.
 - 🏆 1st Place Winner – 24-Hour National-Level Vibe Coding Hackathon.
 - 🌱 Constantly learning, building, and experimenting with new technologies.
-
----
+- 
 
 <h2 align="left">
   <samp>TECH STACK</samp>
@@ -105,8 +102,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
----
-
 
 <h2 align="left">
   <strong>Featured Projects</strong>
@@ -138,8 +133,6 @@ An integrated digital campus management platform that centralizes academic and a
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 </p>
 
----
-
 ### 🟣 02. INVISPAY
 **Intelligent KYC & Digital Payments Platform**
 
@@ -166,8 +159,6 @@ An intelligent digital payments application focused on secure payment workflows,
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square"/>
 </p>
-
----
 
 ### 🟢 03. KRIYO AI
 **AI-Powered Heritage-to-Commerce Platform**
@@ -200,8 +191,6 @@ An AI-powered heritage-to-commerce platform empowering traditional artisans, pre
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 </p>
 
----
-
 ### 🔵 04. AICTE IDEA LAB PLATFORM
 **Digital Innovation Lab Management System**
 
@@ -226,8 +215,6 @@ A digital platform designed to improve the accessibility, organization, and mana
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
-
----
 
 ### 🟠 05. SMART EXPENSE VISUALIZER
 **AI-Powered Personal Finance & Expense Analysis**
@@ -258,8 +245,6 @@ An intelligent expense management application designed to analyze financial tran
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
 </p>
 
----
-
 ### 🏏 06. IPL AUCTION WEB APPLICATION
 **Interactive IPL Auction Management Platform**
 
@@ -283,16 +268,14 @@ A web-based IPL auction project focused on player management and auction-related
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
 
-<h2>
-  <img src="https://img.shields.io/badge/ACHIEVEMENTS-F59E0B?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <code>Achievements</code>
 </h2>
 
 - 🥇 **1st Place Winner** – 24-Hour National-Level Vibe Coding Hackathon.
 - 💰 Won **₹25,000** in prize money with Team Techverse.
 - 🚀 Selected among **200 teams from 1,500+ registrations**.
 - 📍 Suresh Gyan Vihar University, Jaipur – Aestr Alpha.
-
----
 
 
 <h2 align="left">
@@ -313,19 +296,15 @@ A web-based IPL auction project focused on player management and auction-related
 - Worked with data analysis, preprocessing, and exploratory data analysis to understand and interpret datasets.
 - Gained hands-on experience with Python-based data science workflows and machine learning concepts.
 
----
-
 
 <h2 align="left">
-  <b>Certifications</b>
+  <code>Certifications</code>
 </h2>
 
 - NPTEL – Programming in Java (SWAYAM)
 - IBM SkillsBuild – Introduction to AI
 - Microsoft – Generative AI for Data Science
 - Google Gemini Student Program (2026–2029)
-
----
 
 <h2>
   <img src="https://img.shields.io/badge/GITHUB_STATISTICS-6366F1?style=for-the-badge&labelColor=0F172A" />
@@ -341,11 +320,8 @@ A web-based IPL auction project focused on player management and auction-related
 
 </div>
 
----
-
-
 <div align="center">
-       💬 Let's Connect and Build Something Innovative!
+      <code> 💬 Let's Connect and Build Something Innovative! </code>
   
   <h2>Turning ideas into meaningful digital experiences.</h2>
 <p>
