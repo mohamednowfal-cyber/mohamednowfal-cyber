@@ -41,20 +41,22 @@
 </p>
 </div>
 <h2 align="left">
-  <span>About Me</span>
+  <code>About Me</code>
 </h2>
 
-- 🎓 B.Tech Artificial Intelligence and Data Science student.
-- 💻 Front-End Developer passionate about building modern, responsive web applications.
-- 🎨 UI/UX Designer focused on creating intuitive and user-friendly experiences.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
-- 🚀 Exploring full-stack development, AI-powered applications, and innovative technologies.
-- 🏆 1st Place Winner – 24-Hour National-Level Vibe Coding Hackathon.
-- 🌱 Constantly learning, building, and experimenting with new technologies.
-- 
+I'm **Mohamed Nowfal M**, an Artificial Intelligence and Data Science undergraduate student passionate about building modern digital products by combining
+**Front-End Engineering, UI/UX Design, and Artificial Intelligence**.
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science (2024–2028).
+- 🎨 Focused on crafting responsive interfaces, intuitive user experiences, and modern design systems.
+- 🤖 Exploring **Generative AI, AI Agents, Machine Learning, Computer Vision, and Mobile-based applications**.
+- 🚀 Building practical projects across **Web Development, Mobile Applications, and AI-powered solutions**.
+- 💼 Gained industry exposure through internships at **NSIC (Computer Vision)** and **Prodigy Infotech (Data Science)**.
+- 🏆 **1st Place Winner** – 24-Hour National-Level Vibe Coding Hackathon, winning ₹25,000 with Team Techverse.
+  
 
 <h2 align="left">
-  <code>TECH STACK</code>
+  <code>Tech Stack</code>
 </h2>
 
 ###  Programming Languages
