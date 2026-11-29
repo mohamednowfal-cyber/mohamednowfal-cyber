@@ -291,21 +291,25 @@ A web-based IPL auction project focused on player management and auction-related
 
 ---
 
+
 ## 💼 Experience
 
 ### NSIC
 **Computer Vision Intern**  
 *December 2025 – January 2026*
 
-- Worked on computer vision concepts and practical applications.
+- Explored computer vision techniques, image processing concepts, and AI-driven visual analysis.
+- Gained practical exposure to developing intelligent solutions for real-world visual recognition tasks.
 
 ### Prodigy Infotech
 **Data Science Intern**  
 *August 2025 – September 2025*
 
-- Explored data science concepts and practical implementation.
+- Worked with data analysis, preprocessing, and exploratory data analysis to understand and interpret datasets.
+- Gained hands-on experience with Python-based data science workflows and machine learning concepts.
 
 ---
+
 
 ## 📜 Certifications
 
@@ -334,10 +338,20 @@ A web-based IPL auction project focused on player management and auction-related
 ### 💬 Let's Connect and Build Something Innovative!
 
 **"Turning ideas into meaningful digital experiences."**
-
-<a href="https://nowfiii-portfolio.vercel.app">Portfolio</a> •
-<a href="https://www.linkedin.com/in/mohamed-nowfal-m-0941b1378/">LinkedIn</a> •
-<a href="https://github.com/mohamednowfal-cyber">GitHub</a> •
-<a href="https://leetcode.com/u/MohamedNowfal18/">LeetCode</a>
+<div align="center">
+<p>
+  <a href="https://nowfiii-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-nowfal-m-0941b1378/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:muhmednowfal@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/MohamedNowfal18/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
 </div>
