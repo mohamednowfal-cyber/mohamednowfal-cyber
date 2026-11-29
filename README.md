@@ -56,8 +56,8 @@
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/TECH_STACK-7C3AED?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <samp>TECH STACK</samp>
 </h2>
 
 ###  Programming Languages
@@ -108,8 +108,8 @@
 ---
 
 
-<h2>
-  <img src="https://img.shields.io/badge/FEATURED_PROJECTS-0891B2?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <strong>Featured Projects</strong>
 </h2>
 
 ### 🔷 01. STUDX
@@ -295,8 +295,8 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 
-<h2>
-  <img src="https://img.shields.io/badge/PROFESSIONAL_EXPERIENCE-059669?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <code>Professional Experience</code>
 </h2>
 
 ### NSIC
@@ -316,8 +316,8 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 
-<h2>
-  <img src="https://img.shields.io/badge/CERTIFICATIONS-DB2777?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <b>Certifications</b>
 </h2>
 
 - NPTEL – Programming in Java (SWAYAM)
@@ -345,9 +345,9 @@ A web-based IPL auction project focused on player management and auction-related
 
 
 <div align="center">
-###💬 Let's Connect and Build Something Innovative!
+       💬 Let's Connect and Build Something Innovative!
   
-  <h2>"Turning ideas into meaningful digital experiences.</h2>
+  <h2>Turning ideas into meaningful digital experiences.</h2>
 <p>
   <a href="https://nowfiii-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
