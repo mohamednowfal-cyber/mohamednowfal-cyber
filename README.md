@@ -1,25 +1,22 @@
 
-<!-- ================================================= -->
-<!--             MOHAMED NOWFAL PROFILE                 -->
-<!-- ================================================= -->
+<!-- ===================== PROFILE HEADER ===================== -->
 
 <div align="center">
+
 <pre>
 ███╗   ███╗ ██████╗ ██╗  ██╗ █████╗ ███╗   ███╗███████╗██████╗
 ████╗ ████║██╔═══██╗██║  ██║██╔══██╗████╗ ████║██╔════╝██╔══██╗
 ██╔████╔██║██║   ██║███████║███████║██╔████╔██║█████╗  ██║  ██║
 ██║╚██╔╝██║██║   ██║██╔══██║██╔══██║██║╚██╔╝██║██╔══╝  ██║  ██║
-██║ ╚═╝ ██║╚██████╔╝██║  ██║██║  ██║██║ ╚═╝ ██║███████╗██████╔╝ 
-╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═════╝                 
+██║ ╚═╝ ██║╚██████╔╝██║  ██║██║  ██║██║ ╚═╝ ██║███████╗██████╔╝
+╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═════╝
 
-
-██   ██   █████   ██   ██  ███████   █████   ██
-███  ██  ██   ██  ██   ██  ██       ██   ██  ██
-████ ██  ██   ██  ██   ██  ██       ██   ██  ██
-██ ████  ██   ██  ██ █ ██  █████    ███████  ██
-██  ███  ██   ██  ██ █ ██  ██       ██   ██  ██
-██   ██  ██   ██  ███ ███  ██       ██   ██  ██
-██   ██   █████    ██ ██   ██       ██   ██  ███████
+███╗   ██╗ ██████╗ ██╗    ██╗███████╗ █████╗ ██╗     
+████╗  ██║██╔═══██╗██║    ██║██╔════╝██╔══██╗██║     
+██╔██╗ ██║██║   ██║██║ █╗ ██║█████╗  ███████║██║     
+██║╚██╗██║██║   ██║██║███╗██║██╔══╝  ██╔══██║██║     
+██║ ╚████║╚██████╔╝╚███╔███╔╝███████╗██║  ██║███████╗
+╚═╝  ╚═══╝ ╚═════╝  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝╚══════╝
 
 ███╗   ███╗
 ████╗ ████║
@@ -27,26 +24,22 @@
 ██║╚██╔╝██║
 ██║ ╚═╝ ██║
 ╚═╝     ╚═╝
-
-
 </pre>
 
-# MOHAMED NOWFAL M.
-
-### AI & DATA SCIENCE STUDENT | FRONT-END DEVELOPER | UI/UX DESIGNER
+### Front-End Developer | UI/UX Designer | AI & Data Science Student
 
 <p>
   <a href="https://nowfiii-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/mohamed-nowfal-m-0941b1378/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/MohamedNowfal18/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:muhmednowfal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/MohamedNowfal18/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
@@ -56,342 +49,197 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Mohamed Nowfal M.**, an enthusiastic **Artificial Intelligence and Data Science undergraduate** with a strong interest in building modern digital experiences.
-
-I'm passionate about combining **Front-End Development, UI/UX Design, and Artificial Intelligence** to create intuitive, scalable, and meaningful applications.
-
-- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
-- 💻 Focused on Front-End Development and modern web technologies.
-- 🎨 Interested in UI/UX Design and creating user-centric interfaces.
-- 🤖 Exploring Generative AI, AI Agents, and intelligent applications.
-- 📱 Building cross-platform applications using Flutter.
-- 🏆 First Prize Winner – 24-Hour National Level Vibe Coding Hackathon.
-- 🚀 Constantly learning, experimenting, and building innovative projects.
+- 🎓 B.Tech Artificial Intelligence and Data Science student.
+- 💻 Front-End Developer passionate about building modern, responsive web applications.
+- 🎨 UI/UX Designer focused on creating intuitive and user-friendly experiences.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- 🚀 Exploring full-stack development, AI-powered applications, and innovative technologies.
+- 🏆 1st Place Winner – 24-Hour National-Level Vibe Coding Hackathon.
+- 🌱 Constantly learning, building, and experimenting with new technologies.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
 ### Programming Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,ts"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
-### Front-End Development
-
+### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,flutter,androidstudio,dart"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
 </p>
 
-- React.js
-- HTML5, CSS3, JavaScript, TypeScript
-- Flutter & Dart
-- Responsive Web Design
-- Framer Motion
-- Radix UI
-- shadcn/ui
-
-### UI/UX & Design
-
+### UI/UX Design
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,tailwindcss"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spline-000000?style=for-the-badge&logo=spline&logoColor=white" />
 </p>
 
-- Figma
-- UI/UX Design
-- Wireframing & Prototyping
-- Design Systems
-- Poster and Visual Design
-
-### AI, Data Science & Machine Learning
-
+### Backend & Database
 <p>
-  <img src="https://skillicons.dev/icons?i=python,opencv,sklearn"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
 
-- Artificial Intelligence
-- Generative AI
-- Machine Learning
-- Computer Vision
-- Google Gemini
-- OpenAI API
-- OCR Integration
-- Retrieval-Augmented Generation (RAG)
-
-### Databases & Backend Technologies
-
+### AI / ML & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,sqlite,fastapi"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
-
-- MySQL
-- PostgreSQL
-- MongoDB
-- Firebase
-- SQLite
-- FastAPI
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel"/>
-</p>
-
-- Git & GitHub
-- VS Code
-- Android Studio
-- Docker
-- Spline
-- Vercel
-- Google Cloud
-
----
-
-## 💼 Professional Experience
-
-### Front-End Developer & UI/UX Designer
-**Vyphera Groups Pvt. Ltd.** | September 2025 – Present
-
-- Working with the Front-End Development Team to build modern web interfaces.
-- Contributing to UI/UX design and user experience improvements.
-- Involved in the Editing and Poster Design Team.
-- Creating visually engaging and user-friendly digital experiences.
-
-### Computer Vision Intern
-**National Small Industries Corporation (NSIC)** | December 2025 – January 2026
-
-- Gained practical exposure to Computer Vision concepts and applications.
-- Explored image processing and AI-driven visual solutions.
-
-### Data Science Intern
-**Prodigy Infotech** | August 2025 – September 2025
-
-- Gained practical experience in Data Science workflows.
-- Worked with data analysis and machine learning concepts.
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 1. StudX – Centralized Campus Management Platform
 
-### 🔷 01. STUDX
-**Centralized Campus Management Platform**
+**Description:**
+- Developed an integrated digital management system centralizing academic and administrative workflows.
+- Provides unified multi-role access for students, faculty, and administrators through a single mobile application.
+- Improves institutional coordination, data transparency, and real-time accessibility.
 
-<a href="https://github.com/harsha4207/jaipur-new">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Tech Stack:**
 
-</div>
+`Flutter` `Python` `FastAPI` `PostgreSQL` `Docker`
 
-An integrated digital campus management platform that centralizes academic and administrative workflows through a unified mobile application.
-
-**Key Features**
-
-- Unified multi-role access for students, faculty, and administrators.
-- Centralized academic and administrative workflows.
-- Improved cross-campus data transparency.
-- Operational coordination and real-time accessibility.
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+**Repository:** [StudX – GitHub](https://github.com/harsha4207/jaipur-new)
 
 ---
 
-<div align="center">
+### 2. InvisPay – Intelligent Digital Payments Platform
 
-### 🟣 02. INVISPAY
-**Intelligent KYC & Digital Payments Platform**
+**Description:**
+- Developing a modern digital payments platform focused on secure and seamless payment experiences.
+- Designed around KYC verification, AML monitoring, and fraud detection workflows.
+- Focuses on improving transaction security and financial accessibility.
 
-<a href="https://github.com/mohamednowfal-cyber/InvisPay">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Tech Stack:**
 
-</div>
+`Flutter` `Dart` `AI` `KYC` `AML` `Fraud Detection`
 
-An intelligent digital payments application focused on secure payment workflows, identity verification, and AI-assisted financial security.
-
-**Key Features**
-
-- Digital payment and INR-focused workflows.
-- KYC verification and user onboarding.
-- AML monitoring concepts.
-- AI-driven fraud detection agents.
-- Secure and user-friendly payment dashboard.
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square"/>
-</p>
+**Repository:** [InvisPay – GitHub](https://github.com/mohamednowfal-cyber/InvisPay)
 
 ---
 
-<div align="center">
+### 3. KRIYO AI – AI-Powered Heritage-to-Commerce Platform
 
-### 🟢 03. KRIYO AI
-**AI-Powered Heritage-to-Commerce Platform**
+**Description:**
+- An AI-powered platform empowering artisans, preserving traditional crafts, and connecting them with markets.
+- Enables artisans to showcase handmade products with descriptions and heritage stories.
+- Integrates AI-powered capabilities to support craft discovery and heritage-based commerce.
 
-<a href="https://github.com/mohamednowfal-cyber/KRIYO-AI">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Tech Stack:**
 
-</div>
+`Flutter` `Dart` `Python` `FastAPI` `ChromaDB` `Sentence Transformers` `SQLite`
 
-An AI-powered heritage-to-commerce platform empowering traditional artisans, preserving cultural crafts, and connecting handmade products with digital markets.
-
-**Key Features**
-
-- Artisan-focused Flutter mobile application.
-- Handmade craft uploads and management.
-- Digital heritage storytelling.
-- AI-powered craft intelligence and RAG knowledge retrieval.
-- Inventory and order management.
-- Cultural heritage preservation and craft discovery.
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+**Repository:** [KRIYO AI – GitHub](https://github.com/mohamednowfal-cyber/KRIYO-AI)
 
 ---
 
-<div align="center">
+### 4. AICTE IDEA Lab – Lab Management Platform
 
-### 🔵 04. AICTE IDEA LAB PLATFORM
-**Digital Innovation Lab Management System**
+**Description:**
+- Developed a digital platform interface for an institutional IDEA Lab.
+- Focuses on organizing lab information, improving accessibility, and supporting lab access management.
+- Designed to provide a responsive and user-friendly experience for students and administrators.
 
-<a href="https://github.com/mohamednowfal-cyber/AICTE_IDEALAB">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Focus Areas:**
 
-</div>
+`Frontend Development` `Responsive UI` `Lab Access Management`
 
-A digital platform designed to improve the accessibility, organization, and management of institutional innovation laboratories.
-
-**Key Features**
-
-- Digital lab information and discovery.
-- Lab access management.
-- Institutional workflow management.
-- Responsive frontend experience.
-- Improved accessibility to innovation lab resources.
-
-**Technology Focus**
-
-- Front-End Development
-- Responsive Web Design
-- User Interface Development
-- Lab Access Management
+**Repository:** [AICTE IDEA Lab – GitHub](https://github.com/mohamednowfal-cyber/AICTE_IDEALAB)
 
 ---
 
-<div align="center">
+### 5. Smart Expense Visualizer – Intelligent Expense Tracker
 
-### 🟠 05. SMART EXPENSE VISUALIZER
-**AI-Powered Personal Finance & Expense Analysis**
+**Description:**
+- Built a personal finance application for tracking and analyzing expenses.
+- Uses OCR to extract information from uploaded receipts.
+- Applies machine learning to categorize expenses and generate useful financial insights.
+- Includes interactive data visualizations for expense analysis.
 
-<a href="https://github.com/mohamednowfal-cyber/MP-Smart-Expense">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Tech Stack:**
 
-</div>
+`Python` `Streamlit` `Google Cloud Vision` `Scikit-learn` `Pandas` `Plotly` `SQLite`
 
-An intelligent expense management application designed to analyze financial transactions, visualize spending patterns, and provide AI-powered financial insights.
-
-**Key Features**
-
-- Expense tracking and categorization.
-- Receipt scanning using Google Cloud Vision OCR.
-- Machine Learning-based expense categorization.
-- Interactive financial dashboards.
-- AI-powered financial assistant.
-- Data visualization and spending analysis.
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Vision-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
-</p>
+**Repository:** [Smart Expense Visualizer – GitHub](https://github.com/mohamednowfal-cyber/MP-Smart-Expense)
 
 ---
 
-<div align="center">
+### 6. IPL Auction Web – IPL Auction Management
 
-### 🏏 06. IPL AUCTION WEB APPLICATION
-**Interactive IPL Auction Management Platform**
+**Description:**
+- Developed a web-based IPL auction project.
+- Focuses on presenting auction-related information through a browser-based interface.
+- Provides an interactive frontend experience for IPL auction management.
 
-<a href="https://github.com/mohamednowfal-cyber/IPL-AUCTION-MODEL-WEB">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Tech Stack:**
 
-</div>
+`HTML5` `CSS3` `JavaScript`
 
-A web-based IPL auction project focused on player management and auction-related workflows.
-
-**Key Features**
-
-- IPL auction interface.
-- Player and auction management.
-- Interactive web experience.
+**Repository:** [IPL Auction Web – GitHub](https://github.com/mohamednowfal-cyber/IPL-AUCTION-MODEL-WEB)
 
 ---
 
 ## 🏆 Achievements
 
-### 🥇 First Prize – National Level Vibe Coding Hackathon
+- 🥇 **1st Place Winner** – 24-Hour National-Level Vibe Coding Hackathon.
+- 💰 Won **₹25,000** in prize money with Team Techverse.
+- 🚀 Selected among **200 teams from 1,500+ registrations**.
+- 📍 Suresh Gyan Vihar University, Jaipur – Aestr Alpha.
 
-- Secured **1st Place** in a 24-Hour National Level Vibe Coding Hackathon.
-- Won a cash prize of **₹25,000**.
-- Participated as part of **Team Techverse**.
-- Selected among **200 teams from 1,500+ registrations**.
-- Organized at Suresh Gyan Vihar University, Jaipur, in association with Aestr Alpha.
+---
+
+## 💼 Experience
+
+### Vyphera Groups Pvt Ltd
+**Front-End Developer | UI/UX Designer**  
+*September 2025 – Present*
+
+- Working with the Front-End Development Team.
+- Contributing to UI/UX design and digital poster creation.
+- Developing user-focused interfaces and visual assets.
+
+### NSIC
+**Computer Vision Intern**  
+*December 2025 – January 2026*
+
+- Worked on computer vision concepts and practical applications.
+
+### Prodigy Infotech
+**Data Science Intern**  
+*August 2025 – September 2025*
+
+- Explored data science concepts and practical implementation.
 
 ---
 
 ## 📜 Certifications
 
-- **NPTEL / SWAYAM** – Programming in Java.
-- **IBM SkillsBuild** – Introduction to Artificial Intelligence.
-- **Microsoft** – Generative AI for Data Science (August 2025).
-- **Google** – Gemini Student Program (2026–2029).
-
----
-
-## 🎓 Education
-
-**B.Tech – Artificial Intelligence and Data Science**
-
-Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College
-
-2024 – 2028
-
-**CGPA: 7.91**
+- NPTEL – Programming in Java (SWAYAM)
+- IBM SkillsBuild – Introduction to AI
+- Microsoft – Generative AI for Data Science
+- Google Gemini Student Program (2026–2029)
 
 ---
 
@@ -399,40 +247,22 @@ Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohamednowfal-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohamednowfal-cyber&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamednowfal-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamednowfal-cyber&theme=tokyonight&hide_border=true" />
 
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=mohamednowfal-cyber&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamednowfal-cyber&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🧩 LeetCode
 
 <div align="center">
 
-<a href="https://github.com/mohamednowfal-cyber">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mohamed-nowfal-m-0941b1378/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
 <a href="https://leetcode.com/u/MohamedNowfal18/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://nowfiii-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="mailto:muhmednowfal@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 </div>
@@ -441,16 +271,13 @@ Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College
 
 <div align="center">
 
-### "Building ideas. Designing experiences. Engineering possibilities."
+### 💬 Let's Connect and Build Something Innovative!
 
-**Thanks for visiting my profile!**
+**"Turning ideas into meaningful digital experiences."**
 
-<a href="https://leetcode.com/u/MohamedNowfal18/">
-  <img src="https://img.shields.io/badge/Let's%20Connect%20on-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer"/>
+<a href="https://nowfiii-portfolio.vercel.app">Portfolio</a> •
+<a href="https://www.linkedin.com/in/mohamed-nowfal-m-0941b1378/">LinkedIn</a> •
+<a href="https://github.com/mohamednowfal-cyber">GitHub</a> •
+<a href="https://leetcode.com/u/MohamedNowfal18/">LeetCode</a>
 
 </div>
