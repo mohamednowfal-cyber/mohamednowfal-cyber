@@ -324,7 +324,6 @@ A web-based IPL auction project focused on player management and auction-related
 
 <div align="center">
       <code> 💬 Let's Connect and Build Something Innovative! </code>
-  
   <h2>Turning ideas into meaningful digital experiences.</h2>
 <p>
   <a href="https://nowfiii-portfolio.vercel.app">
@@ -340,5 +339,4 @@ A web-based IPL auction project focused on player management and auction-related
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
-
 </div>
