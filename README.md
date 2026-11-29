@@ -1,4 +1,3 @@
-
 <!-- ===================== PROFILE HEADER ===================== -->
 
 <div align="center">
@@ -47,7 +46,9 @@
 
 ---
 
-## 👨‍💻 About Me
+<h2>
+  <img src="https://img.shields.io/badge/ABOUT_ME-2563EB?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 - 🎓 B.Tech Artificial Intelligence and Data Science student.
 - 💻 Front-End Developer passionate about building modern, responsive web applications.
