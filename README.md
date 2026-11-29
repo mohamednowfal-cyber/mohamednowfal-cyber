@@ -2,8 +2,7 @@
 <!--                  NOWFAL PROFILE                    -->
 <!-- ================================================= -->
 
-<div align="center">
-
+<p align="center">
 <pre>
 ██   ██   █████   ██   ██  ███████   █████   ██
 ███  ██  ██   ██  ██   ██  ██       ██   ██  ██
@@ -13,7 +12,9 @@
 ██   ██  ██   ██  ███ ███  ██       ██   ██  ██
 ██   ██   █████    ██ ██   ██       ██   ██  ███████
 </pre>
+</p>
 
+<div align="center">
 # MOHAMED NOWFAL M.
 
 ### AI & DATA SCIENCE STUDENT | FRONT-END DEVELOPER | UI/UX DESIGNER
