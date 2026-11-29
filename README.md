@@ -56,7 +56,9 @@
 
 ---
 
-## 🛠️ Tech Stack
+<h2>
+  <img src="https://img.shields.io/badge/TECH_STACK-7C3AED?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 ###  Programming Languages
 <p>
@@ -106,7 +108,9 @@
 ---
 
 
-## 🚀 Featured Projects
+<h2>
+  <img src="https://img.shields.io/badge/FEATURED_PROJECTS-0891B2?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 ### 🔷 01. STUDX
 **Centralized Campus Management Platform**
@@ -279,7 +283,9 @@ A web-based IPL auction project focused on player management and auction-related
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
 
-## 🏆 Achievements
+<h2>
+  <img src="https://img.shields.io/badge/ACHIEVEMENTS-F59E0B?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 - 🥇 **1st Place Winner** – 24-Hour National-Level Vibe Coding Hackathon.
 - 💰 Won **₹25,000** in prize money with Team Techverse.
@@ -289,7 +295,9 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 
-## 💼 Experience
+<h2>
+  <img src="https://img.shields.io/badge/PROFESSIONAL_EXPERIENCE-059669?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 ### NSIC
 **Computer Vision Intern**  
@@ -308,7 +316,9 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 
-## 📜 Certifications
+<h2>
+  <img src="https://img.shields.io/badge/CERTIFICATIONS-DB2777?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 - NPTEL – Programming in Java (SWAYAM)
 - IBM SkillsBuild – Introduction to AI
@@ -317,7 +327,9 @@ A web-based IPL auction project focused on player management and auction-related
 
 ---
 
-## 📊 GitHub Statistics
+<h2>
+  <img src="https://img.shields.io/badge/GITHUB_STATISTICS-6366F1?style=for-the-badge&labelColor=0F172A" />
+</h2>
 
 <div align="center">
 
@@ -332,10 +344,9 @@ A web-based IPL auction project focused on player management and auction-related
 ---
 
 
-### 💬 Let's Connect and Build Something Innovative!
-
-
 <div align="center">
+###💬 Let's Connect and Build Something Innovative!
+  
   <h2>"Turning ideas into meaningful digital experiences.</h2>
 <p>
   <a href="https://nowfiii-portfolio.vercel.app">
