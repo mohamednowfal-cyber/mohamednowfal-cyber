@@ -46,8 +46,8 @@
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/ABOUT_ME-2563EB?style=for-the-badge&labelColor=0F172A" />
+<h2 align="left">
+  <span>About Me</span>
 </h2>
 
 - 🎓 B.Tech Artificial Intelligence and Data Science student.
