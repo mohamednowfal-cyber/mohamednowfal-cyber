@@ -15,7 +15,7 @@
 </p>
 
 <div align="center">
-# MOHAMED NOWFAL M.
+ MOHAMED NOWFAL M.
 
 ### AI & DATA SCIENCE STUDENT | FRONT-END DEVELOPER | UI/UX DESIGNER
 
@@ -49,8 +49,6 @@ I'm passionate about combining **Front-End Development, UI/UX Design, and Artifi
 - 🏆 First Prize Winner – 24-Hour National Level Vibe Coding Hackathon.
 - 🚀 Constantly learning, experimenting, and building innovative projects.
 
-**My Goal:** Transform ideas into impactful digital products through technology, creativity, and continuous innovation.
-
 ---
 
 ## 🛠️ Technical Skills
@@ -62,78 +60,35 @@ I'm passionate about combining **Front-End Development, UI/UX Design, and Artifi
 
 ### Front-End Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,flutter,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=react,vite,flutter,androidstudio,dart" />
 </p>
 
-- React.js
-- HTML5, CSS3, JavaScript, TypeScript
-- Flutter & Dart
-- Responsive Web Design
-- Framer Motion
-- Radix UI
-- shadcn/ui
 
 ### UI/UX & Design
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,photoshop" />
+  <img src="https://skillicons.dev/icons?i=figma,tailwindcss,radixui,framermotion" />
 </p>
 
-- Figma
-- UI/UX Design
-- Wireframing & Prototyping
-- Design Systems
-- Poster and Visual Design
 
 ### AI, Data Science & Machine Learning
 <p>
   <img src="https://skillicons.dev/icons?i=python,opencv,sklearn" />
 </p>
 
-- Artificial Intelligence
-- Generative AI
-- Machine Learning
-- Computer Vision
-- Google Gemini
-- OpenAI API
-- OCR Integration
-- Retrieval-Augmented Generation (RAG)
 
 ### Databases & Backend Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,sqlite,fastapi" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,fastapi" />
 </p>
 
-- MySQL
-- PostgreSQL
-- MongoDB
-- Firebase
-- SQLite
-- FastAPI
 
 ### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker" />
 </p>
 
-- Git & GitHub
-- VS Code
-- Android Studio
-- Docker
-- Spline
-- Vercel
-- Google Cloud
-
----
 
 ## 💼 Professional Experience
-
-### Front-End Developer & UI/UX Designer
-**Vyphera Groups Pvt. Ltd.** | September 2025 – Present
-
-- Working with the Front-End Development Team to build modern web interfaces.
-- Contributing to UI/UX design and user experience improvements.
-- Involved in the Editing and Poster Design Team.
-- Creating visually engaging and user-friendly digital experiences.
 
 ### Computer Vision Intern
 **National Small Industries Corporation (NSIC)** | December 2025 – January 2026
@@ -213,8 +168,8 @@ A digital platform concept focused on improving the management and accessibility
 - Secured **1st Place** in a 24-Hour National Level Vibe Coding Hackathon.
 - Won a cash prize of **₹25,000**.
 - Participated as part of **Team Techverse**.
-- Selected among **200 teams from 1,500+ registrations**.
-- Organized at Suresh Gyan Vihar University, Jaipur, in association with Aestr Alpha / Techverse.
+- Selected among **150 teams from 2,000+ registrations**.
+- Organized at Suresh Gyan Vihar University, Jaipur, in association with Aestr Alpha.
 
 ---
 
@@ -222,8 +177,6 @@ A digital platform concept focused on improving the management and accessibility
 
 - **NPTEL / SWAYAM** – Programming in Java.
 - **IBM SkillsBuild** – Introduction to Artificial Intelligence.
-- **Lloyds** – UX Design.
-- **Deloitte** – Cyber Security.
 - **Microsoft** – Generative AI for Data Science (August 2025).
 - **Google** – Gemini Student Program (2026–2029).
 
@@ -237,7 +190,7 @@ Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College
 
 2024 – 2028
 
-**CGPA: 7.83**
+**CGPA: 7.91**
 
 ---
 
