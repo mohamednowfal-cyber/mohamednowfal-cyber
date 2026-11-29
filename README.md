@@ -66,13 +66,13 @@ I'm passionate about combining **Front-End Development, UI/UX Design, and Artifi
 
 ### UI/UX & Design
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,tailwindcss,radixui,framermotion" />
+  <img src="https://skillicons.dev/icons?i=figma,tailwindcss" />
 </p>
 
 
 ### AI, Data Science & Machine Learning
 <p>
-  <img src="https://skillicons.dev/icons?i=python,opencv,sklearn" />
+  <img src="https://skillicons.dev/icons?i=python,opencv" />
 </p>
 
 
@@ -84,7 +84,7 @@ I'm passionate about combining **Front-End Development, UI/UX Design, and Artifi
 
 ### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </p>
 
 
@@ -119,7 +119,7 @@ An intelligent expense management application designed to analyze financial tran
 - AI-powered financial assistant.
 - Data visualization and spending analysis.
 
-**Tech Stack:** Python, Streamlit, Google Cloud Vision, Scikit-learn, OpenAI API, Pandas, Plotly, SQLite.
+**Tech Stack:** Python, Streamlit, Plotly, SQLite.
 
 🔗 [GitHub Repository](https://github.com/mohamednowfal-cyber/MP-Smart-Expense)
 
@@ -147,7 +147,7 @@ An AI-powered platform designed to empower traditional artisans by connecting ha
 - AI-powered craft assistance.
 - Inventory and order management.
 
-**Tech Stack:** Flutter, AI Integration, Mobile Application Development.
+**Tech Stack:** Flutter, Dart, Mobile Application Development.
 
 ### 4. AICTE IDEA Lab Platform
 **Digital Lab Management System**
