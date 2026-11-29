@@ -54,7 +54,7 @@
 - 
 
 <h2 align="left">
-  <samp>TECH STACK</samp>
+  <code>TECH STACK</code>
 </h2>
 
 ###  Programming Languages
@@ -104,7 +104,7 @@
 
 
 <h2 align="left">
-  <strong>Featured Projects</strong>
+  <code>Featured Projects</code>
 </h2>
 
 ### 🔷 01. STUDX
